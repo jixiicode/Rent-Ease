@@ -49,7 +49,6 @@ grid.addEventListener('click', event => {
 
 const messageDialog = document.querySelector('#messageDialog');
 function showMessage(title, body) { document.querySelector('#messageTitle').textContent = title; document.querySelector('#messageBody').textContent = body; messageDialog.showModal(); }
-document.querySelector('#loginBtn').addEventListener('click', () => showMessage('Welcome back', 'Account access will let you save favourites and manage your inquiries.'));
 document.querySelector('#listBtn').addEventListener('click', () => showMessage('List with RentEase', 'Create a clear listing and reach renters who are ready to move.'));
 document.querySelector('#ownerCta').addEventListener('click', () => showMessage('Your next renter could be here', 'Start your property listing with RentEase today.'));
 document.addEventListener('click', event => { if (event.target.closest('.close-dialog')) event.target.closest('dialog').close(); if (event.target.closest('.close-message')) messageDialog.close(); if (event.target.closest('.inquiry-button')) { propertyDialog.close(); showMessage('Inquiry ready to send', 'Sign in to ask the owner about availability, visits and move-in dates.'); } });

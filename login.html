@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sign in to RentEase to save stays and manage inquiries." />
+  <title>Log in | RentEase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="login.css" />
+</head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <section class="auth-panel auth-intro">
+      <a class="brand auth-brand" href="index.html"><span class="brand-mark">R</span>RentEase</a>
+      <div class="auth-intro-copy">
+        <p class="eyebrow">Welcome back</p>
+        <h1>Your next place is<br /><em>waiting for you.</em></h1>
+        <p>Sign in to save the homes you love, revisit inquiries, and make your move with confidence.</p>
+      </div>
+      <div class="auth-testimonial">
+        <div class="quote-mark">“</div>
+        <p>RentEase made comparing places feel effortless. I found my PG in one weekend.</p>
+        <div><strong>Riya M.</strong><span>Student, Surat</span></div>
+      </div>
+      <div class="auth-orbit orbit-one"></div><div class="auth-orbit orbit-two"></div>
+    </section>
+    <section class="auth-panel auth-form-panel">
+      <a class="back-link" href="index.html">← Back to home</a>
+      <div class="auth-form-wrap">
+        <p class="eyebrow">Account access</p>
+        <h2>Good to see you again.</h2>
+        <p class="auth-subtitle">Enter your details to continue to RentEase.</p>
+        <form id="loginForm" novalidate>
+          <label class="auth-field" for="email">Email address<input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required /></label>
+          <label class="auth-field password-field" for="password">Password<input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" minlength="6" required /><button class="password-toggle" type="button" aria-label="Show password" aria-pressed="false">Show</button></label>
+          <div class="auth-options"><label class="remember"><input type="checkbox" name="remember" /> <span>Remember me</span></label><a href="#reset" id="resetLink">Forgot password?</a></div>
+          <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+          <button class="button auth-submit" type="submit">Log in <span>→</span></button>
+        </form>
+        <div class="auth-divider"><span>or continue with</span></div>
+        <button class="google-button" type="button" id="googleBtn"><span class="google-g">G</span> Google</button>
+        <p class="auth-switch">New to RentEase? <a href="#signup" id="signupLink">Create an account</a></p>
+      </div>
+    </section>
+  </main>
+  <script src="login.js"></script>
+</body>
+</html>
