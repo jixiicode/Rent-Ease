@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="RentEase helps you find a comfortable PG or flat that fits your life and budget." />
+  <title>RentEase | Find your place</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="RentEase home"><span class="brand-mark">R</span>RentEase</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#listings">Explore stays</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#hosts">For owners</a>
+    </nav>
+    <div class="header-actions">
+      <button class="text-button" id="loginBtn">Log in</button>
+      <button class="button button-small" id="listBtn">List your property</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">A simpler way to rent</p>
+        <h1>A place that feels <em>right</em> from day one.</h1>
+        <p class="hero-text">Explore verified-looking PGs and flats, compare the details that matter, and reach out when you find the one.</p>
+        <div class="trust-row" aria-label="RentEase highlights">
+          <span><b>500+</b> stays to explore</span>
+          <span class="dot"></span>
+          <span><b>24 hrs</b> average response</span>
+        </div>
+      </div>
+      <div class="hero-photo-wrap">
+        <img class="hero-photo" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1100&q=85" alt="Modern sunlit home exterior" />
+        <div class="hero-float-card">
+          <div class="float-icon">⌂</div>
+          <div><strong>Find your comfort zone</strong><span>PGs, flats & shared homes</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="search-section" aria-label="Find a property">
+      <form class="search-box" id="searchForm">
+        <label class="search-field location-field">
+          <span class="field-label">Where do you want to live?</span>
+          <span class="input-line"><span class="field-icon">⌖</span><input id="locationInput" type="search" placeholder="Search a city or neighbourhood" /></span>
+        </label>
+        <label class="search-field">
+          <span class="field-label">Property type</span>
+          <select id="typeSelect" aria-label="Property type"><option value="all">Any type</option><option value="PG">PG</option><option value="Flat">Flat</option></select>
+        </label>
+        <label class="search-field">
+          <span class="field-label">Your monthly budget</span>
+          <select id="budgetSelect" aria-label="Monthly budget"><option value="all">Any budget</option><option value="10000">Under ₹10,000</option><option value="15000">Under ₹15,000</option><option value="20000">Under ₹20,000</option></select>
+        </label>
+        <button class="search-button" type="submit"><span>Search homes</span><span aria-hidden="true">→</span></button>
+      </form>
+    </section>
+
+    <section class="section listings-section" id="listings">
+      <div class="section-heading">
+        <div><p class="eyebrow">Handpicked for you</p><h2>Places worth coming home to.</h2></div>
+        <button class="view-all" id="viewAllBtn">View all stays <span>↗</span></button>
+      </div>
+      <div class="filter-row" aria-label="Listing filters">
+        <button class="filter active" data-filter="all">All stays</button>
+        <button class="filter" data-filter="PG">Paying guest</button>
+        <button class="filter" data-filter="Flat">Flats</button>
+        <button class="filter" data-filter="girls">For women</button>
+        <button class="filter" data-filter="boys">For men</button>
+      </div>
+      <p class="results-note" id="resultsNote" aria-live="polite">Showing popular stays near you</p>
+      <div class="listing-grid" id="listingGrid"></div>
+    </section>
+
+    <section class="why-section" id="how-it-works">
+      <div class="why-image"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85" alt="Bright, furnished apartment living room" /></div>
+      <div class="why-copy">
+        <p class="eyebrow">Move with confidence</p>
+        <h2>Every detail, before you make the move.</h2>
+        <p>Finding a rental should feel exciting, not exhausting. RentEase brings the questions, photos and essentials together so you can make a clear choice.</p>
+        <div class="benefit"><span class="benefit-icon">✓</span><div><strong>Compare without the chaos</strong><p>Rent, room type, amenities and location—side by side.</p></div></div>
+        <div class="benefit"><span class="benefit-icon">✓</span><div><strong>Ask directly, safely</strong><p>Send an inquiry to the relevant owner in a few taps.</p></div></div>
+        <a class="inline-link" href="#listings">Start exploring <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="steps-section">
+      <p class="eyebrow">How RentEase works</p>
+      <h2>Your next home in three easy steps.</h2>
+      <div class="steps">
+        <article><span class="step-number">01</span><h3>Tell us what you need</h3><p>Search by city, budget, room type and the amenities you care about.</p></article>
+        <article><span class="step-number">02</span><h3>Explore & compare</h3><p>Browse clear property details and save your favourite options.</p></article>
+        <article><span class="step-number">03</span><h3>Send an inquiry</h3><p>Ask the owner your questions and take the next step with confidence.</p></article>
+      </div>
+    </section>
+
+    <section class="owner-banner" id="hosts">
+      <div><p class="eyebrow">For property owners</p><h2>Your property deserves<br />to be discovered.</h2><p>Reach people who are actively looking for a place like yours.</p></div>
+      <button class="button button-light" id="ownerCta">List a property <span>→</span></button>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">R</span>RentEase</a><p>Made for easier moves and better beginnings.</p><span>© 2026 RentEase</span></footer>
+
+  <dialog id="propertyDialog" class="property-dialog">
+    <button class="close-dialog" aria-label="Close property details">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+  <dialog id="messageDialog" class="message-dialog">
+    <button class="close-dialog" aria-label="Close">×</button>
+    <div class="message-icon">✦</div><h2 id="messageTitle">Welcome to RentEase</h2><p id="messageBody">This is where your easier move begins.</p><button class="button close-message">Got it</button>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
